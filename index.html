@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posting Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>Criar Nova Publicação</h2>
+            <form id="post-form">
+                <div class="form-group">
+                    <label for="titulo">Título do Post:</label>
+                    <input type="text" id="titulo" placeholder="Digite um título interessante..." required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="conteudo">Conteúdo:</label>
+                    <textarea id="conteudo" rows="5" placeholder="O que você está pensando hoje?" required></textarea>
+                </div>
+
+                <button type="submit" id="btn-enviar">Publicar Post</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section class="feed-section">
+            <h2>Feed de Publicações</h2>
+            <article class="post-card">
+                <h3 id="renderizador-titulo">O seu título aparecerá aqui...</h3>
+                <p id="renderizador-conteudo">O conteúdo do seu post aparecerá aqui assim que você enviar!</p>
+            </article>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
